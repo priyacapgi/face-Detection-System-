@@ -1,0 +1,112 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers & linters
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE & editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+
+# Logs & runtime output
+logs/
+*.log
+output/
+outputs/
+runs/
+frames/
+captured/
+recordings/
+screenshots/
+temp/
+tmp/
+
+# Face detection: datasets & media (keep samples out of repo)
+data/
+dataset/
+datasets/
+images/
+videos/
+faces/
+known_faces/
+unknown_faces/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Model weights & large binaries (download separately)
+models/
+weights/
+checkpoints/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+*.pkl
+*.joblib
+*.weights
+*.caffemodel
+
+# Haar/LBPH training artifacts (keep cascades in repo if small)
+*.xml.bak
+trainer/
+
+# OpenCV & NumPy dumps
+*.npy
+*.npz
+
+# Database & encodings (face recognition stores)
+*.db
+*.sqlite
+*.sqlite3
+encodings/
+face_encodings/
